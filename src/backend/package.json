@@ -17,7 +17,7 @@
     "cors": "^2.8.5",
     "express": "^4.21.2",
     "jsonwebtoken": "^9.0.2",
-    "nodemailer": "^6.10.0"
+    "nodemailer": "^7.0.7"
   },
   "devDependencies": {
     "nodemon": "^3.1.9",
